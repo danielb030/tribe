@@ -11,10 +11,10 @@ export const $TeamChat = {
             },
             isRequired: true,
         },
-        interrupt_decision: {
+        interrupt: {
             type: 'any-of',
             contains: [{
-                type: 'InterruptDecision',
+                type: 'Interrupt',
             }, {
                 type: 'null',
             }],
